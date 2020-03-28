@@ -30,6 +30,13 @@ Many components displayed here. Needs to be tested
 * Text Input
 * Toggle Button
 
+## [Aurelia reorderable plugin](https://github.com/buttonwoodcx/bcx-aurelia-reorderable-repeat)
+
+[Documentation](https://buttonwoodcx.github.io/doc-bcx-aurelia-dnd/reorderable-repeat)
+
+## Aurelia and bootstrap
+[Easy install](https://discourse.aurelia.io/t/using-bootstrap-v4-in-a-requirejs-based-aurelia-cli-application/21)
+
 ## Aurelia Semantic UI(not recommended)
 Written on dev's home page: 
 
