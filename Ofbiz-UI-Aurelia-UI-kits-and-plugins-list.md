@@ -4,8 +4,6 @@
 
 [Demo](https://adarshpastakia.github.io/auf-demo-v3/#/)
 
-
-
 ## [Aurelia toolkits](https://github.com/aurelia-ui-toolkits)
 ### Aurelia materialize bridge
 [From their homepage](https://aurelia-ui-toolkits.github.io/demo-materialize/#/samples/catalog)
@@ -20,6 +18,17 @@ Aurelia v-grid has had no updates since Aug 27, 2017.
 ## [Webcomponents.org](https://www.webcomponents.org/element/vanillawc/wc-social-link)
 
 Many components displayed here. Needs to be tested
+
+## [Aurelia widgets](https://github.com/drive/aurelia-widgets)
+
+##### Contains widgets like: 
+* Checkbox
+* Combo Box
+* Currency Input
+* Radio Button
+* Text Display
+* Text Input
+* Toggle Button
 
 ## Aurelia Semantic UI(not recommended)
 Written on dev's home page: 
