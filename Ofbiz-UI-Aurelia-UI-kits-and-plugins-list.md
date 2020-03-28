@@ -37,6 +37,8 @@ Many components displayed here. Needs to be tested
 
 Use both link to get an understanding. Is a framework, and needs a viewport in app.html.
 
+Seems to be not mobile friendly. [Issue](https://github.com/adarshpastakia/aurelia-ui-framework/issues/79)
+
 [Demo](https://aurelia-ui-framework.herokuapp.com/)
 
 [Demo](https://adarshpastakia.github.io/auf-demo-v3/#/)
