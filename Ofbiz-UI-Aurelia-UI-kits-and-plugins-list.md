@@ -1,6 +1,6 @@
 ## [Aurelia UI framework](https://github.com/adarshpastakia/aurelia-ui-framework)
 
-Use both link to get an understanding
+Use both link to get an understanding. Is a framework, and needs a viewport in app.html.
 
 [Demo](https://aurelia-ui-framework.herokuapp.com/)
 
