@@ -1,5 +1,7 @@
 ## [Aurelia UI framework](https://github.com/adarshpastakia/aurelia-ui-framework)
 
+Use both link to get an understanding
+
 [Demo](https://aurelia-ui-framework.herokuapp.com/)
 
 [Demo](https://adarshpastakia.github.io/auf-demo-v3/#/)
@@ -33,6 +35,8 @@ Many components displayed here. Needs to be tested
 ## [Aurelia reorderable plugin](https://github.com/buttonwoodcx/bcx-aurelia-reorderable-repeat)
 
 [Documentation](https://buttonwoodcx.github.io/doc-bcx-aurelia-dnd/reorderable-repeat)
+
+## [Aurelia UX](https://aux-demo.web.app/getting-started)
 
 ## Aurelia and bootstrap
 [Easy install](https://discourse.aurelia.io/t/using-bootstrap-v4-in-a-requirejs-based-aurelia-cli-application/21)
