@@ -1,3 +1,11 @@
+## [Aurelia UI framework](https://github.com/adarshpastakia/aurelia-ui-framework)
+
+[Demo](https://aurelia-ui-framework.herokuapp.com/)
+
+[Demo](https://adarshpastakia.github.io/auf-demo-v3/#/)
+
+
+
 ## [Aurelia toolkits](https://github.com/aurelia-ui-toolkits)
 ### Aurelia materialize bridge
 [From their homepage](https://aurelia-ui-toolkits.github.io/demo-materialize/#/samples/catalog)
@@ -8,6 +16,10 @@
 ### Aurelia v-grid
 Aurelia v-grid has had no updates since Aug 27, 2017.
 [Old demo and documentation](https://aurelia-ui-toolkits-1.gitbook.io/aurelia-v-grid-docs/)
+
+## [Webcomponents.org](https://www.webcomponents.org/element/vanillawc/wc-social-link)
+
+Many components displayed here. Needs to be tested
 
 ## Aurelia Semantic UI(not recommended)
 Written on dev's home page: 
