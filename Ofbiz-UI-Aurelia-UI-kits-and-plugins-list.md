@@ -1,11 +1,3 @@
-## [Aurelia UI framework](https://github.com/adarshpastakia/aurelia-ui-framework)
-
-Use both link to get an understanding. Is a framework, and needs a viewport in app.html.
-
-[Demo](https://aurelia-ui-framework.herokuapp.com/)
-
-[Demo](https://adarshpastakia.github.io/auf-demo-v3/#/)
-
 ## [Aurelia toolkits](https://github.com/aurelia-ui-toolkits)
 ### Aurelia materialize bridge
 [From their homepage](https://aurelia-ui-toolkits.github.io/demo-materialize/#/samples/catalog)
@@ -40,6 +32,14 @@ Many components displayed here. Needs to be tested
 
 ## Aurelia and bootstrap
 [Easy install](https://discourse.aurelia.io/t/using-bootstrap-v4-in-a-requirejs-based-aurelia-cli-application/21)
+
+## [Aurelia UI framework(work in progress)](https://github.com/adarshpastakia/aurelia-ui-framework)
+
+Use both link to get an understanding. Is a framework, and needs a viewport in app.html.
+
+[Demo](https://aurelia-ui-framework.herokuapp.com/)
+
+[Demo](https://adarshpastakia.github.io/auf-demo-v3/#/)
 
 ## Aurelia Semantic UI(not recommended)
 Written on dev's home page: 
