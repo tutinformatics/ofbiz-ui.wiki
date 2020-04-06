@@ -11,7 +11,19 @@ Aurelia v-grid has had no updates since Aug 27, 2017.
 
 ## [Webcomponents.org](https://www.webcomponents.org/element/vanillawc/wc-social-link)
 
-Many components displayed here. Needs to be tested
+All components have an instruction how to use them.
+
+Some nice components are:
+
+[Dropdown with responsive search](https://www.webcomponents.org/element/Juravenator/paper-dropdown-input)
+
+[Some UI elements](https://www.webcomponents.org/element/nuxeo/nuxeo-ui-elements)
+
+[Fancy jelly checkbox](https://www.webcomponents.org/element/jelly-checkbox)
+
+[Materialize grid system](https://www.webcomponents.org/element/aaroncadillac/materialize-grid-system)
+
+There are a lot of examples.
 
 ## [Aurelia widgets](https://github.com/drive/aurelia-widgets)
 
