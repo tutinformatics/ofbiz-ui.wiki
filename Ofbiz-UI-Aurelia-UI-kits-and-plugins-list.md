@@ -9,6 +9,14 @@
 Aurelia v-grid has had no updates since Aug 27, 2017.
 [Old demo and documentation](https://aurelia-ui-toolkits-1.gitbook.io/aurelia-v-grid-docs/)
 
+## [Shopify draggable list component](https://shopify.github.io/draggable/examples/simple-list.html)
+
+Fun looking list component for a draggable menu
+
+## [Codepen aurelia search code snippets](https://codepen.io/search/pens?q=aurelia&cursor=ZD0xJm89MCZwPTI=)
+
+Some interesting ideas for components and parts to use in our project.
+
 ## [Webcomponents.org](https://www.webcomponents.org/element/vanillawc/wc-social-link)
 
 All components have an instruction how to use them.
